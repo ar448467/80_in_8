@@ -81,7 +81,7 @@ class OptiverGUI:
         for i, btn in enumerate(self.buttons):
             btn.config(text=choices[i], bg=BTN_COLOR, state="normal")
 
-        self.lbl_score.config(text=f"Score: {self.game.score} ({self.game.questions_asked})")
+        self.lbl_score.config(text=f"Score: {self.game.score}, Question number: ({self.game.questions_asked})")
 
     def _on_click(self, idx):
         if self.input_locked or not self.game.is_running:
@@ -137,7 +137,7 @@ class OptiverGUI:
         self.root.after(100, self._update_timer)
 
     def end_game(self):
-        messagebox.showinfo("Koniec!", f"Twój wynik: {self.game.score} w 8 minut.")
+        messagebox.showinfo("The End!", f"Your Result: {self.game.score} in 8 minutes.")
         self.root.destroy()
 
 if __name__ == "__main__":
