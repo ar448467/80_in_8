@@ -160,6 +160,7 @@ class DynamicGenerator:
             
         return MathQuestion(" ".join(parts), correct_val, ans_type)
 
+
 if __name__ == "__main__":
     gen = DynamicGenerator()
     print("--- TEST FINALNY ---")
