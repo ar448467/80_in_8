@@ -3,14 +3,13 @@ from tkinter import messagebox
 from game_loop import GameLoop
 from global_functions import clean_val
 
-# Konfiguracja kolorów (Styl a'la Trading Platform)
-BG_COLOR = "#1e1e1e"       # Ciemne tło
-TEXT_COLOR = "#ffffff"     # Biały tekst
-BTN_COLOR = "#3a3a3a"      # Ciemnoszare przyciski
-BTN_HOVER = "#505050"      # Jaśniejszy szary przy najechaniu
-ACCENT_COLOR = "#00b4d8"   # Niebieski akcent
-CORRECT_COLOR = "#2dc937"  # Zielony
-WRONG_COLOR = "#cc3232"    # Czerwony
+BG_COLOR = "#1e1e1e"      
+TEXT_COLOR = "#ffffff"     
+BTN_COLOR = "#3a3a3a"      
+BTN_HOVER = "#505050"      
+ACCENT_COLOR = "#00b4d8"   
+CORRECT_COLOR = "#2dc937"  
+WRONG_COLOR = "#cc3232"    
 FONT_MAIN = ("Consolas", 24, "bold")
 FONT_BIG = ("Consolas", 40, "bold")
 FONT_BTN = ("Arial", 18, "bold")

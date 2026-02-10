@@ -79,6 +79,9 @@ class GameLoop:
         return is_correct
 
     def get_time_left(self) -> float:
+        if self.questions_asked > 80:
+            self.is_running = False
+
         if not self.is_running:
             return 0.0
         elapsed = time.time() - self.start_time
@@ -95,4 +98,4 @@ class GameLoop:
         return f"{m:02d}:{s:02d}"
 
     def is_game_over(self) -> bool:
-        return self.get_time_left() <= 0
+        return (self.get_time_left() <= 0 or self.questions_asked >= 10)
