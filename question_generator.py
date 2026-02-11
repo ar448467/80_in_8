@@ -98,9 +98,12 @@ class DynamicGenerator:
         else: return self._pure_frac(op)
 
     def _pure_int(self, op) -> MathQuestion:
-        a = self._generate_int(5, 50)
-        b = self._generate_int(5, 50)
-        if op in ['*', '/']: a, b = self._generate_int(2, 12), self._generate_int(2, 12)
+        maximum_a = 50 if random.random() < 0.6 else 500
+        maximum_b = 50 if random.random() < 0.6 else 500
+
+        a = self._generate_int(5, maximum_a)
+        b = self._generate_int(5, maximum_b)
+        if op in ['*', '/']: a, b = self._generate_int(2, 22), self._generate_int(2, 22)
         
         if op == '/' or op == '-': 
              res_val = a.value * b.value if op == '/' else a.value + b.value

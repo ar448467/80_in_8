@@ -98,4 +98,4 @@ class GameLoop:
         return f"{m:02d}:{s:02d}"
 
     def is_game_over(self) -> bool:
-        return (self.get_time_left() <= 0 or self.questions_asked >= 10)
+        return (self.get_time_left() <= 0 or self.questions_asked >= 80)
